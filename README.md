@@ -1,2 +1,0 @@
-# gajognamu-privacy
-Gajognamu Privacy
